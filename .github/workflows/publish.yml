@@ -24,3 +24,6 @@ jobs:
               run: test "v$(ruby -Ilib -e 'require "noburi_send/version"; print NoburiSend::VERSION')" = "${GITHUB_REF_NAME}"
             - run: bundle exec rake test
             - uses: rubygems/release-gem@v1
+              with:
+                  # Account that owns the gem. Required to create it through a pending trusted publisher.
+                  owner: '258672'
